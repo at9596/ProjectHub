@@ -73,4 +73,4 @@ gem "tailwindcss-rails", "~> 4.4"
 
 gem "foreman", "~> 0.90.0"
 
-gem "pagy", "~> 43.5"
+gem "pagy", "~> 43.6"
